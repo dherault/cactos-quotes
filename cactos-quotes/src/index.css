@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@media print {
+  @page {
+    size: A4;
+    margin: 1.5cm;
+  }
+
+  body {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  /* Force page breaks between quote packs */
+  .quote-pack {
+    break-after: page;
+    page-break-after: always;
+  }
+
+  /* Prevent page breaks inside quote blocks */
+  .quote-item {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
